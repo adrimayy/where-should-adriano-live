@@ -12,7 +12,7 @@ Nothing here is scored: these are links out of the page. pipeline/write_places.p
 import datetime, json, math, pathlib, re, sys, time, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-UA = 'where-should-you-live-atlas/1.0 (https://github.com/adrimayy/where-should-adriano-live; build script)'
+UA = 'where-should-you-live-atlas/1.0 (https://github.com/adrimayy/where-should-you-live; build script)'
 BROWSER = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15'
 WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'

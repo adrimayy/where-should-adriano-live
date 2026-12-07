@@ -6,7 +6,7 @@ A short quiz that branches on your answers (about a dozen questions) re-weights 
 Spanish, Portuguese, French, German, Chinese, Hindi and Arabic. Nothing is scored on screen until you
 answer the quiz (or open a saved or shared take).
 
-**To use it:** visit [adrianorangel.org/where-should-adriano-live](https://www.adrianorangel.org/where-should-adriano-live/), or open `index.html` in any browser (it also works straight from your disk).
+**To use it:** visit [adrianorangel.org/where-should-you-live](https://www.adrianorangel.org/where-should-you-live/), or open `index.html` in any browser (it also works straight from your disk).
 
 ![Where should you live?](https://www.adrianorangel.org/img/og/atlas.jpg)
 
