@@ -6,7 +6,13 @@ A short quiz that branches on your answers (about a dozen questions) re-weights 
 Spanish, Portuguese, French, German, Chinese, Hindi and Arabic. Nothing is scored on screen until you
 answer the quiz (or open a saved or shared take).
 
-**To use it:** visit the GitHub Pages site, or open `index.html` in any browser (it also works straight from your disk).
+**To use it:** visit [adrianorangel.org/where-should-adriano-live](https://www.adrianorangel.org/where-should-adriano-live/), or open `index.html` in any browser (it also works straight from your disk).
+
+![Where should you live?](https://www.adrianorangel.org/img/og/atlas.jpg)
+
+[How I built it, in real screens →](https://www.adrianorangel.org/atlas.html)
+
+**The hard part:** the first formula put New York on top, until its best numbers turned out to be estimates. Now every score is recomputed 120 times with each value moved by its likely error, so the page shows a range instead of false precision.
 
 ## What's in this repository
 
