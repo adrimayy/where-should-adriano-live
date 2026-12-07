@@ -179,6 +179,9 @@ in `js/07-quiz.js`).
   towns of 5,000 people or more (Census Bureau, ACS 2020-2024), each with its metro: typing one offers the metro,
   and the metro's details open with a line saying which town led there and that the figures are for the whole
   metro. A town that is already an atlas place keeps its own entry. No score changes.
+- **Bottom sections line up (v72):** on a wide screen "Judgment calls" and "How the scores work" sat centred on
+  the page, wider than and offset from "Fine-tune the weights" above them. All three now sit in the same column
+  as the list and the map.
 
 ## What held up
 
